@@ -55,11 +55,7 @@
 </p>
 
 <p align="center">
-  <img src="https://github-profile-trophy.vercel.app/?username=IT-axiosjj&theme=tokyonight&no-frame=true&no-bg=true&margin-w=4" />
-</p>
-
-<p align="center">
-  <img src="https://github-readme-activity-graph.vercel.app/graph?username=IT-axiosjj&theme=tokyo-night&hide_border=true" />
+  <img src="https://ghchart.rshah.org/7c3aed/IT-axiosjj" alt="Contribution Chart" />
 </p>
 
 ### 🚀 Featured Projects
