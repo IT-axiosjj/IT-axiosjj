@@ -1,4 +1,4 @@
-![header](https://capsule-render.vercel.app/api?type=waving&color=0:7c3aed,100:06b6d4&height=200&section=header&text=IT-axiosjj&fontSize=70&fontColor=ffffff&animation=fadeIn&fontAlignY=38&desc=Frontend%20Developer%20%7C%20Vue%20%2F%20uni-app%20%2F%20TypeScript&descAlignY=55&descAlign=50)
+![banner](./banner.png)
 
 <p align="center">
   <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=22&pause=1000&color=22D3EE&center=true&vCenter=true&width=600&lines=Hi+there+%F0%9F%91%8B%2C+I'm+IT-axiosjj;Vue3+%2B+uni-app+%2B+TypeScript;Building+templates+%26+tools+for+developers;Code%2C+Create%2C+Ship+%F0%9F%9A%80" alt="Typing SVG" />
@@ -37,12 +37,21 @@
 ### 📊 GitHub Stats
 
 <p align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=IT-axiosjj&show_icons=true&theme=tokyonight&hide_border=true&count_private=true" height="170" />
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=IT-axiosjj&layout=compact&theme=tokyonight&hide_border=true" height="170" />
+  <img src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=IT-axiosjj&theme=tokyonight" />
 </p>
 
 <p align="center">
-  <img src="https://github-readme-streak-stats.herokuapp.com/?user=IT-axiosjj&theme=tokyonight&hide_border=true" height="170" />
+  <img src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=IT-axiosjj&theme=tokyonight" />
+  <img src="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=IT-axiosjj&theme=tokyonight" />
+</p>
+
+<p align="center">
+  <img src="https://github-profile-summary-cards.vercel.app/api/cards/most-commit-language?username=IT-axiosjj&theme=tokyonight" />
+  <img src="https://github-profile-summary-cards.vercel.app/api/cards/productive-time?username=IT-axiosjj&theme=tokyonight&utcOffset=8" />
+</p>
+
+<p align="center">
+  <img src="https://streak-stats.demolab.com/?user=IT-axiosjj&theme=tokyonight&hide_border=true" />
 </p>
 
 <p align="center">
