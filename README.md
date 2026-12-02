@@ -55,7 +55,7 @@
 </p>
 
 <p align="center">
-  <img src="./profile-3d-contrib/profile-purple-animate.svg" alt="3D Contribution Graph" />
+  <img src="https://ghchart.rshah.org/7c3aed/IT-axiosjj" alt="Contribution Chart" />
 </p>
 
 ### 🚀 Featured Projects
